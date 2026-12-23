@@ -1,0 +1,7 @@
+import {
+  "tudou1291-cell/cn_id_check",
+}
+
+options(
+  "is-main": true,
+)
